@@ -7,7 +7,7 @@
 
 #nav{
  height:100px;
- background-color: #006400;
+ /* background-color: #006400; */
  position: relative;
  top: 0;
  display: flex;
@@ -83,8 +83,9 @@
   
 }
 .login-buttton{
-          background-color: rgb(33, 151, 194);
-          text-align: center;
+          background-color: whitesmoke;
+          padding-top: 10px ;
+          margin-top: 10px; 
           color: rgb(16, 15, 15);
           display: block;
           font-size: x-large;
@@ -95,13 +96,16 @@
           border-radius: 18px;      
           cursor: pointer; 
           transition: background-color 0.3s, color 0.3s;
+          box-shadow: 8px 8px ;
+
+
 }
 .login-buttton:hover{
     background-color: #008000;
     color: white;
     cursor: pointer;
 }
-.login-buttton
+
 
 #nav_image1{
     width: 100%;
@@ -128,7 +132,7 @@ a{
 }
 
 .main-div{
-     height: 1550px;
+     height: auto;
 }
 
 #big-banner{
@@ -147,7 +151,7 @@ a{
        /* background-color: aqua; */
        color: #212529;
        font: 16px system-ui ;
-       margin: 24px 43.2px 0px;
+       margin: 24px 43.2px 5px;
        padding: 0px 12px;
 
 }
@@ -156,6 +160,15 @@ h3.heading{
   font-size: 1.75rem;
   color: #008000;
   margin-bottom: .5rem;
+}
+
+
+
+#footer-0{
+
+  height: 180px;
+  background-color: aqua;
+  margin-bottom: 20px;
 }
 
 footer{
