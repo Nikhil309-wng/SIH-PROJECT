@@ -83,13 +83,25 @@
   
 }
 .login-buttton{
+          background-color: rgb(33, 151, 194);
+          text-align: center;
+          color: rgb(16, 15, 15);
           display: block;
           font-size: x-large;
-          height: 20px;
-          margin-right: 50px;
+          height: 36px;
+          margin-right: 20px;
+          margin-left: 8px;
           border: 1px solid black;
-          border-radius: 7px;       
+          border-radius: 18px;      
+          cursor: pointer; 
+          transition: background-color 0.3s, color 0.3s;
 }
+.login-buttton:hover{
+    background-color: #008000;
+    color: white;
+    cursor: pointer;
+}
+.login-buttton
 
 #nav_image1{
     width: 100%;
