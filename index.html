@@ -5,6 +5,63 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Waste Management System</title>
     <link rel="stylesheet" href="style.css">
+
+     <style>
+    * {
+      margin: 0;
+      padding: 0;
+      /* box-sizing: border-box; */
+    }
+
+    .slider {
+      width:100%;
+      max-width: 100%;
+      height: 400px;
+      margin: auto;
+      overflow: hidden;
+      border-radius: 15px;
+      position: relative;
+    }
+
+    .slides {
+      display: flex;
+      width: auto;
+      height: auto;
+      animation: slide 16s infinite;
+    }
+
+    .slides img {
+      width: 100%;
+      height: 100%;
+      /* object-fit:cover; */
+      /* background-size: cover; */
+    }
+
+    @keyframes slide {
+      0%   { margin-left: 0; }
+      10%  { margin-left: 0; }
+
+      10%  { margin-left: -100%; }
+      20%  { margin-left: -100%; }
+
+      25%  { margin-left: -200%; }
+      35%  { margin-left: -200%; }
+
+      40%  { margin-left: -300%; }
+      50%  { margin-left: -300%; }
+      
+      55%  { margin-left: -400%; }
+      65%  { margin-left: -400%; }
+
+      70%  { margin-left: -500%; }
+      80%  { margin-left: -500%; }
+
+      85%  { margin-left: -500%; }
+      95%  { margin-left: -500%; }
+
+      100% { margin-left: 0; }
+    }
+  </style>
 </head>
 <body>
     <header>
@@ -38,7 +95,20 @@
      <main>
         <div class="main-div">
 
-          <div id="big-banner"></div>
+          <div id="big-banner">
+            <div class="slides">
+                <img id="slider-rush" src="/images/sihimage0.avif" alt="Image 1">
+                <img id="slider-rush" src="/images/sihimage2.avif" alt="Image 2">
+                <img id="slider-rush" src="/images/sihimage9.jpg" alt="Image 3">
+                <img id="slider-rush" src="/images/sihimage3.avif" alt="Image 4">
+                <img id="slider-rush" src="/images/sihimage8.webp" alt="Image 5">
+                <img id="slider-rush" src="/images/sihimage4.jpg" alt="Image 6">
+                <img id="slider-rush" src="/images/sihimage5.jpg" alt="Image 7">
+                <img id="slider-rush" src="/images/sihimage6.webp" alt="Image 8">
+                <img id="slider-rush" src="/images/sihimage7.jpg" alt="Image 9">
+                
+            </div>
+        </div>
            <div id="whats-new-links" >
 
               <div class="banner">
@@ -92,18 +162,36 @@
     </div>
         </div>
    </div>
+   
 
+    <section id="section">
+
+         <div id="section-van"><h1>Revolutionary features</h1> </div>
+         <div id="section-tagline">Transforming waste management with cutting-edge technology</div>
+         <div id="feature-div">
+          
+         </div>
+           
+
+    </section>
+
+
+
+
+
+    
 
      </main>
 
       
     <div id="footer-0">
 
-          <div class="footer-box"></div>      
-          <div class="footer-box"></div>    
-          <div class="footer-box"></div>        
-          <div class="footer-box"></div>    
-          <div class="footer-box"></div>    
+          <div style="margin-left: 280px; margin-right: 3px;"  class="footer-box" id="ing-box-0" ></div>      
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-1"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-2"></div>        
+          <div style="margin-right: 4px;"    class="footer-box"  id="ing-box-3"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-4"></div>   
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-5"></div>    
 
 
     </div>
