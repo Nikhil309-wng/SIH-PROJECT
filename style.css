@@ -211,10 +211,20 @@ h3.heading{
   align-self: center;
   
 }
+.features:hover{
+  background-color: rgb(143, 241, 167);
+  height: 370px;
+  width: 420px;
+  border-radius: 10%;
+  display: inline-block;
+  box-shadow:  4px 4px 4px 4px  #50555a;
+  opacity: 0.5;
+  align-self: center;
+  
+}
 
 #feature-1{
   margin-left: 100px;
-  background: linear-gradient(to bottom right , white 10%, rgb(249, 132, 15) );
 }
 
  #feature-4{
