@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Waste Management | Sign In / Sign Up</title>
+    <link rel="stylesheet" href="sign_up.css">
+</head>
+
+<body>
+    <div class="container" id="form-container">
+        <div class="logo">
+            <!-- Waste management icon -->
+            <img src="https://t3.ftcdn.net/jpg/04/58/93/38/360_F_458933803_myifmcP8qxvFAiLAcFmzbb91A9cAKvfq.jpg"
+                alt="Waste Bin Logo">
+        </div>
+        <h2 id="form-title">Sign In</h2>
+        <form id="auth-form">
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <select id="role_drop" name="MY_role" id="drop_role" aria-placeholder="ENTER" >
+                <option value="option 1" > Please select your role </option>
+                <option value="option 1" > User login</option>
+                <option value="option 2" > Admin login </option>
+                <option value="option 3" > Employee login </option>
+                <option value="option 1" > Tech Team login</option>
+            </select>
+            <button " type="submit">Sign In</button>
+        </form> 
+
+
+        <div class="forgot">
+            <a onclick="forgotPassword()">Forgot Password?</a>
+        </div>
+
+        <div class="toggle">
+            Don’t have an account? <a onclick="toggleForm()">Sign Up</a>
+        </div>
+    </div>
+
+    <script>
+        function toggleForm() {
+            const title = document.getElementById("form-title");
+            const button = document.querySelector("button");
+            const toggle = document.querySelector(".toggle");
+
+            if (title.innerText === "Sign In") {
+                title.innerText = "Sign Up";
+                button.innerText = "Sign Up";
+                toggle.innerHTML = 'Already have an account? <a onclick="toggleForm()">Sign In</a>';
+            } else {
+                title.innerText = "Sign In";
+                button.innerText = "Sign In";
+                toggle.innerHTML = 'Don’t have an account? <a onclick="toggleForm()">Sign Up</a>';
+            }
+        }
+        {
+            function forgotPassword() {
+                alert("Password recovery is not implemented yet.");
+            }
+        }
+
+
+    </script>
+</body>
+
+</html>
