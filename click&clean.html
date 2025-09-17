@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New item for project </title>
+    <!-- <link rel="stylesheet" href="style.css"> -->
+</head>
+<style>
+  *{    
+    padding:0;
+    margin: 0;
+    /* color: white; */
+
+}
+
+#nav{
+ height:100px;
+ /* background-color: #006400; */
+ position: relative;
+ top: 0;
+ display: flex;
+ align-items: self-start;
+ padding: 0%;
+ margin: 0%;
+
+}
+
+/* #data{
+    background: url('https://media.istockphoto.com/id/1362580060/photo/zero-waste-concept-waste-recycling-for-a-clean-and-healthy-environment-ecology-lifestyle-and.jpg?s=612x612&w=0&k=20&c=3GhFlBTLwWuf8X3ViCyBtX-EzipylIbfv7gcgs0bpV4=');
+    background-size: cover;
+} */
+    #row{
+  display: inline-block;
+  width:95%;
+  display: flex;
+  align-items: center;
+  align-self: center;
+
+}
+
+#col-sm-3{
+  width:20%;
+
+  
+  margin: 2rem;
+  align-self: center;
+}
+
+
+#nav_1{
+    border-radius: 15px;
+    height: 75px;
+    width: 700px;
+    background-color:whitesmoke ;
+    position: relative;
+    left: 0;
+    margin: 12px;
+    box-shadow: 5px , rgba(0,0,0,0.3);
+    overflow: hidden;
+   
+}
+
+#nav_2{
+    height: 75px;
+    width: 800px;
+    background-color:whitesmoke ;
+    border-radius: 15px;
+    position: relative;
+    left: 0;
+    margin: 12px;
+    box-shadow: 5px;
+    align-self:self-end;
+    color: azure;
+    font-weight: bold;
+    display: flex;
+    align-items:center;
+    align-self: center;
+    justify-content: flex-end;
+  
+}
+.login-buttton{
+          background-color: whitesmoke;
+          padding-top: 10px ;
+          margin-top: 10px; 
+          color: rgb(16, 15, 15);
+          display: block;
+          font-size: x-large;
+          height: 36px;
+          margin-right: 20px;
+          margin-left: 8px;
+          border: 1px solid black;
+          border-radius: 18px;      
+          cursor: pointer; 
+          transition: background-color 0.3s, color 0.3s;
+          box-shadow: 8px 8px ;
+
+
+}
+.login-buttton:hover{
+    background-color: #008000;
+    color: white;
+    cursor: pointer;
+}
+
+
+#nav_image1{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+#nav2_1{
+    height: 40px;
+    background-color: #008000; 
+    margin:0%;
+    display: flex;
+    align-items: center;
+    align-self: center;
+    font-size: 20px;
+
+}
+
+a{
+    margin-left: 90px;
+   text-decoration: none;
+   
+   
+}
+
+#feature-title-2{
+  height: 60px;
+  font-size: 50px;
+  font-weight: 300  ;
+  display: flex;
+  justify-content: center;
+}
+
+
+#side-bar{
+   
+   width:150px  ;
+   background-color: #008000;
+}
+
+
+
+
+.hori-div{
+
+  height:300px;
+  width: auto;
+  background-color: blanchedalmond;
+  border: 1px solid black;
+   
+
+
+}
+
+
+.product{
+
+  height:280px;
+  width: 250px;
+  display: inline-block;
+  background-color: antiquewhite;
+  margin: 25px;
+  
+}
+
+/* New styles for waste report system */
+.report-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.report-title {
+    text-align: center;
+    font-size: 2.5em;
+    color: #2c3e50;
+    margin-bottom: 10px;
+    font-weight: 700;
+    background: linear-gradient(45deg, #008000, #00a000);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.report-subtitle {
+    text-align: center;
+    font-size: 1.1em;
+    color: #7f8c8d;
+    margin-bottom: 40px;
+    line-height: 1.6;
+}
+
+.upload-section {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.upload-section:hover {
+    transform: translateY(-5px);
+}
+
+.camera-container {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.camera-feed {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    background: #f8f9fa;
+    border: 3px dashed #008000;
+    border-radius: 15px;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.camera-feed video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.camera-placeholder {
+    color: #95a5a6;
+    font-size: 1.2em;
+    text-align: center;
+}
+
+.camera-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, #008000, #00a000);
+    color: white;
+    box-shadow: 0 4px 15px rgba(0, 128, 0, 0.3);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(45deg, #006600, #008800);
+    box-shadow: 0 6px 20px rgba(0, 128, 0, 0.4);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background: linear-gradient(45deg, #e74c3c, #c0392b);
+    color: white;
+    box-shadow: 0 4px 15px rgba(231, 76, 60, 0.3);
+}
+
+.btn-secondary:hover {
+    background: linear-gradient(45deg, #c0392b, #a93226);
+    transform: translateY(-2px);
+}
+
+.btn-upload {
+    background: linear-gradient(45deg, #3498db, #2980b9);
+    color: white;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.btn-upload:hover {
+    background: linear-gradient(45deg, #2980b9, #1f618d);
+    transform: translateY(-2px);
+}
+
+.file-upload {
+    margin: 20px 0;
+}
+
+.file-upload input[type="file"] {
+    display: none;
+}
+
+.file-upload-label {
+    display: inline-block;
+    padding: 12px 25px;
+    background: linear-gradient(45deg, #f39c12, #e67e22);
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.file-upload-label:hover {
+    background: linear-gradient(45deg, #e67e22, #d35400);
+    transform: translateY(-2px);
+}
+
+.location-section {
+    background: white;
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-weight: 600;
+    font-size: 1em;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    border: 2px solid #ecf0f1;
+    border-radius: 10px;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    background: #f8f9fa;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #008000;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(0, 128, 0, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.submit-section {
+    text-align: center;
+    padding: 20px;
+}
+
+.btn-submit {
+    background: linear-gradient(45deg, #27ae60, #2ecc71);
+    color: white;
+    padding: 15px 40px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 700;
+    box-shadow: 0 6px 20px rgba(39, 174, 96, 0.3);
+}
+
+.btn-submit:hover {
+    background: linear-gradient(45deg, #2ecc71, #27ae60);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(39, 174, 96, 0.4);
+}
+
+.status-message {
+    margin: 20px 0;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+.status-message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.status-success {
+    background: linear-gradient(135deg, #d5f4e6, #a8e6cf);
+    color: #27ae60;
+    border: 2px solid #27ae60;
+}
+
+.status-error {
+    background: linear-gradient(135deg, #fad3d3, #f8b2b2);
+    color: #e74c3c;
+    border: 2px solid #e74c3c;
+}
+
+.captured-image {
+    max-width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    margin: 20px 0;
+}
+
+@media (max-width: 768px) {
+    .report-container {
+        margin: 20px;
+        padding: 20px;
+    }
+    
+    .camera-controls {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .btn {
+        width: 200px;
+        margin: 5px 0;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#footer-0{
+
+  height: 126px;
+  margin-bottom: 20px;
+  display: flex;
+  /* align-items: center;
+  align-self: center; */
+
+}
+
+.footer-box{
+            margin-top: 15px;
+            border: 1px solid slategray;
+            height: 94.11px;  
+            width: 175.74px;
+            display: inline;
+            margin-left: 5px;
+            margin-right: 5px;
+          
+}
+
+
+.footer{
+    position:relative;
+    bottom: 0;
+    width: 100%;
+    font-size: 20px;
+
+}
+
+#ing-box-0{
+
+ background-image: url(/images/india-gov.png);
+}
+
+#ing-box-1{
+
+  background-image: url(/images/mygov.png);
+}
+
+#ing-box-2{
+
+ background-image: url(/images/data-gov.png);
+}
+
+#ing-box-3{
+
+ background-image: url(/images/logo-ngsp.png);
+}
+
+#ing-box-4{
+
+ background-image: url(/images/cpgrams.png);
+}
+
+#ing-box-5{
+
+ background-image: url(/images/pmo-logo.png);
+}
+
+.footer {
+  background-color: #10483C;
+  color: white;
+  padding: 40px 20px;
+  border-top-left-radius: 20%;
+ font-size: 20px;
+ background-size: cover;
+
+}
+
+.footer-top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+
+
+
+
+.footer-column {
+  flex: 1 1 200px;
+  margin: 10px;
+}
+
+.footer-column h4 {
+  margin-bottom: 10px;
+}
+
+.footer-column p {
+  margin: 6px 0;
+}
+
+.newsletter form {
+  margin-top: 10px;
+}
+
+.newsletter input[type="email"] {
+  padding: 10px;
+  border: none;
+  border-radius: 25px;
+  width: 200px;
+  margin-right: 10px;
+}
+
+.newsletter button {
+  padding: 10px 20px;
+  border: none;
+  background-color: #F5C542;
+  color: black;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.footer-bottom a {
+  color: white;
+  text-decoration: none;
+  margin: 0 5px;
+}
+
+.social-icons span {
+  margin: 0 8px;
+}
+
+</style>
+
+<body>
+
+     <!-- Header starts here -->
+
+
+     <header>
+    <div id="nav">
+       <div id="nav_1">
+        <image id="nav_image1" src="/images/nav_1.png">
+       </div>
+       <div id="nav_2">
+          <pre><a class="login-buttton" id="admin-login" href="#" >  ADMIN-LOGIN  </a> </pre>
+          <pre><a class="login-buttton" id="LOG IN " href="sign_up.html" >  LOG IN  </a> </pre>
+       </div>
+
+  
+    </div>
+    </header>
+
+    <subheader>
+         <div id="nav2_1">
+
+         <ul style="margin: 0%;  ">
+            <a  style="color:rgb(255, 255, 255);"  href="#">HOME </a>
+            <a  style="color:rgb(255, 255, 255);"  href="#">ABOUT IDEA</a>
+            <a  style="color:rgb(255, 255, 255);"  href="#">MEDIA CORNER </a>
+            <a  style="color:rgb(255, 255, 255);"  href="#"> GUIDLINES </a>
+            <a  style="color:rgb(255, 255, 255);  "href="#">FAQs </a>
+            <a  style="color:rgb(255, 255, 255);"  href="#">ABOUT US </a>
+            <a  style="color:rgb(255, 255, 255);  "href="#">SIGN IN</a>
+         </ul>
+
+       </div> 
+       <!-- Header ends here -->
+    
+
+      <main>
+         <!-- Waste Report System starts here -->
+         <div class="report-container">
+             <h1 class="report-title">🗑️ Waste Report System</h1>
+             <p class="report-subtitle">Help us make India cleaner by reporting waste dumping sites and overflowing bins. Your report will automatically alert our cleanup team!</p>
+             
+             <div class="upload-section">
+                 <h3 style="text-align: center; color: #2c3e50; margin-bottom: 25px; font-size: 1.5em;">📸 Capture or Upload Image</h3>
+                 
+                 <div class="camera-container">
+                     <div class="camera-feed" id="cameraFeed">
+                         <div class="camera-placeholder" id="cameraPlaceholder">
+                             <p>📷 Camera will appear here</p>
+                             <p style="font-size: 0.9em; margin-top: 10px;">Click "Start Camera" to begin</p>
+                         </div>
+                         <video id="cameraVideo" style="display: none;" autoplay playsinline></video>
+                         <canvas id="captureCanvas" style="display: none;"></canvas>
+                     </div>
+                     
+                     <div class="camera-controls">
+                         <button class="btn btn-primary" id="startCameraBtn" onclick="startCamera()">📹 Start Camera</button>
+                         <button class="btn btn-primary" id="captureBtn" onclick="captureImage()" style="display: none;">📸 Capture Photo</button>
+                         <button class="btn btn-secondary" id="stopCameraBtn" onclick="stopCamera()" style="display: none;">⏹️ Stop Camera</button>
+                     </div>
+                 </div>
+                 
+                 <div style="text-align: center; margin: 20px 0;">
+                     <span style="color: #7f8c8d; font-weight: 600;">OR</span>
+                 </div>
+                 
+                 <div class="file-upload">
+                     <center>
+                         <label for="fileInput" class="file-upload-label">📁 Choose from Gallery</label>
+                         <input type="file" id="fileInput" accept="image/*" onchange="handleFileSelect(event)">
+                     </center>
+                 </div>
+             </div>
+             
+             <div class="location-section">
+                 <h3 style="text-align: center; color: #2c3e50; margin-bottom: 20px; font-size: 1.5em;">📍 Location Details</h3>
+                 
+                 <div class="form-group">
+                     <label for="locationInput">📌 Location/Address:</label>
+                     <input type="text" id="locationInput" placeholder="Enter the exact location of the waste site" required>
+                     <button class="btn btn-upload" onclick="getCurrentLocation()" style="margin-top: 10px; padding: 8px 15px; font-size: 0.9em;">📍 Get Current Location</button>
+                 </div>
+                 
+                 <div class="form-group">
+                     <label for="descriptionInput">📝 Description:</label>
+                     <textarea id="descriptionInput" placeholder="Describe the waste situation (e.g., overflowing bin, illegal dumping, hazardous waste, etc.)" required></textarea>
+                 </div>
+                 
+                 <div class="form-group">
+                     <label for="contactInput">📞 Your Contact Number (Optional):</label>
+                     <input type="tel" id="contactInput" placeholder="Your phone number for updates">
+                 </div>
+             </div>
+             
+             <div class="submit-section">
+                 <button class="btn-submit" onclick="submitReport()">🚀 Submit Waste Report</button>
+             </div>
+             
+             <div id="statusMessage" class="status-message"></div>
+         </div>
+         <!-- Waste Report System ends here -->
+      </main>
+
+
+
+         <!-- Footer starts here -->
+
+    
+        <div id="footer-0">
+
+          <div style="margin-left: 280px; margin-right: 3px;"  class="footer-box" id="ing-box-0" ></div>      
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-1"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-2"></div>        
+          <div style="margin-right: 4px;"    class="footer-box"  id="ing-box-3"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-4"></div>   
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-5"></div>    
+
+
+    </div>
+    
+
+     <footer class="footer">
+
+    <div class="footer-top">
+         <div class="footer-column">
+           <h4>OUR IDEA & AIM</h4>
+             <p>Make india clean</p>
+             <p>recycle all waste </p>
+             <p>produce manure by waste</p>
+             <p>Refer a Friend</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>HELP</h4>
+            <p>Contact Us</p>
+            <p>FAQ</p>
+            <p>Accessibility</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>ABOUT US</h4>
+           <p>Our Story</p>
+           <p>Our Team</p>
+           <p>Tech we used</p>
+           <p>public corner</p>
+           <p>Press corner</p>
+           <p>Careers</p>
+      </div>
+
+      <div class="footer-column newsletter">
+           <p>Become a member of green & clean india</p>
+            <form>
+              <input type="email" placeholder="Your Email Address">
+              <button type="submit">Subscribe</button>
+            </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+         <p>Â© copyrights, Inc. All Rights Reserved</p>
+         <p>
+              <a href="#">Terms of Service</a> |
+              <a href="#">Privacy Policy</a> |
+              <a href="#">Do Not Sell My Information</a>
+         </p>
+      <div class="social-icons">
+           <span>[Instagram]</span>
+           <span>[Facebook]</span>
+           <span>[Twitter]</span>
+           <span>[LinkedIn]</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Footer ends here -->
+
+  <script>
+    let currentStream = null;
+    let capturedImageData = null;
+
+    // Camera functionality
+    async function startCamera() {
+        try {
+            const constraints = {
+                video: {
+                    width: { ideal: 1280 },
+                    height: { ideal: 720 },
+                    facingMode: 'environment' // Use back camera on mobile
+                }
+            };
+            
+            currentStream = await navigator.mediaDevices.getUserMedia(constraints);
+            const video = document.getElementById('cameraVideo');
+            const placeholder = document.getElementById('cameraPlaceholder');
+            
+            video.srcObject = currentStream;
+            video.style.display = 'block';
+            placeholder.style.display = 'none';
+            
+            document.getElementById('startCameraBtn').style.display = 'none';
+            document.getElementById('captureBtn').style.display = 'inline-block';
+            document.getElementById('stopCameraBtn').style.display = 'inline-block';
+            
+            showStatus('Camera started successfully! 📹', 'success');
+        } catch (error) {
+            console.error('Error accessing camera:', error);
+            showStatus('Error accessing camera. Please check permissions. 📷❌', 'error');
+        }
+    }
+
+    function stopCamera() {
+        if (currentStream) {
+            currentStream.getTracks().forEach(track => track.stop());
+            currentStream = null;
+        }
+        
+        const video = document.getElementById('cameraVideo');
+        const placeholder = document.getElementById('cameraPlaceholder');
+        
+        video.style.display = 'none';
+        placeholder.style.display = 'flex';
+        
+        document.getElementById('startCameraBtn').style.display = 'inline-block';
+        document.getElementById('captureBtn').style.display = 'none';
+        document.getElementById('stopCameraBtn').style.display = 'none';
+        
+        showStatus('Camera stopped 📹⏹️', 'success');
+    }
+
+    function captureImage() {
+        const video = document.getElementById('cameraVideo');
+        const canvas = document.getElementById('captureCanvas');
+        const context = canvas.getContext('2d');
+        
+        canvas.width = video.videoWidth;
+        canvas.height = video.videoHeight;
+        context.drawImage(video, 0, 0);
+        
+        // Convert to blob
+        canvas.toBlob((blob) => {
+            capturedImageData = blob;
+            displayCapturedImage(canvas.toDataURL());
+            stopCamera();
+            showStatus('Photo captured successfully! 📸✅', 'success');
+        }, 'image/jpeg', 0.8);
+    }
+
+    function displayCapturedImage(dataUrl) {
+        const cameraFeed = document.getElementById('cameraFeed');
+        cameraFeed.innerHTML = `
+            <img src="${dataUrl}" alt="Captured Image" class="captured-image">
+            <div style="position: absolute; top: 10px; right: 10px; background: rgba(0,0,0,0.7); color: white; padding: 5px 10px; border-radius: 15px; font-size: 0.8em;">
+                ✅ Image Captured
+            </div>
+        `;
+    }
+
+    function handleFileSelect(event) {
+        const file = event.target.files[0];
+        if (file && file.type.startsWith('image/')) {
+            capturedImageData = file;
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                displayCapturedImage(e.target.result);
+                showStatus('Image selected from gallery! 📁✅', 'success');
+            };
+            reader.readAsDataURL(file);
+        } else {
+            showStatus('Please select a valid image file 📷❌', 'error');
+        }
+    }
+
+    function getCurrentLocation() {
+        if (navigator.geolocation) {
+            showStatus('Getting your location... 📍', 'success');
+            
+            navigator.geolocation.getCurrentPosition(
+                (position) => {
+                    const lat = position.coords.latitude;
+                    const lng = position.coords.longitude;
+                    
+                    // Use reverse geocoding to get address (in a real app, you'd use a geocoding service)
+                    document.getElementById('locationInput').value = `Lat: ${lat.toFixed(6)}, Lng: ${lng.toFixed(6)}`;
+                    showStatus('Location obtained successfully! 📍✅', 'success');
+                },
+                (error) => {
+                    console.error('Error getting location:', error);
+                    showStatus('Could not get location. Please enter manually. 📍❌', 'error');
+                }
+            );
+        } else {
+            showStatus('Geolocation is not supported by this browser 📍❌', 'error');
+        }
+    }
+
+    function submitReport() {
+        const location = document.getElementById('locationInput').value.trim();
+        const description = document.getElementById('descriptionInput').value.trim();
+        const contact = document.getElementById('contactInput').value.trim();
+        
+        // Validation
+        if (!capturedImageData) {
+            showStatus('Please capture or select an image first! 📸❌', 'error');
+            return;
+        }
+        
+        if (!location) {
+            showStatus('Please enter the location! 📍❌', 'error');
+            return;
+        }
+        
+        if (!description) {
+            showStatus('Please enter a description! 📝❌', 'error');
+            return;
+        }
+        
+        // Simulate report submission
+        showStatus('Submitting your waste report... ⏳', 'success');
+        
+        setTimeout(() => {
+            // Generate a random report ID
+            const reportId = 'WR' + Date.now().toString().substr(-6);
+            
+            // Simulate sending to head office
+            const reportData = {
+                id: reportId,
+                location: location,
+                description: description,
+                contact: contact || 'Not provided',
+                timestamp: new Date().toISOString(),
+                status: 'pending',
+                priority: calculatePriority(description)
+            };
+            
+            console.log('Report submitted:', reportData);
+            
+            // Clear form
+            document.getElementById('locationInput').value = '';
+            document.getElementById('descriptionInput').value = '';
+            document.getElementById('contactInput').value = '';
+            capturedImageData = null;
+            
+            // Reset camera feed
+            const cameraFeed = document.getElementById('cameraFeed');
+            cameraFeed.innerHTML = `
+                <div class="camera-placeholder">
+                    <p>📷 Camera will appear here</p>
+                    <p style="font-size: 0.9em; margin-top: 10px;">Click "Start Camera" to begin</p>
+                </div>
+            `;
+            
+            showStatus(`🎉 Report submitted successfully! Report ID: ${reportId}. Our cleanup team will be notified immediately!`, 'success');
+            
+            // Simulate team notification
+            setTimeout(() => {
+                showStatus(`📞 Cleanup team has been notified and will reach the site within 24 hours. Track your report with ID: ${reportId}`, 'success');
+            }, 3000);
+            
+        }, 2000);
+    }
+
+    function calculatePriority(description) {
+        const urgentKeywords = ['overflow', 'hazardous', 'toxic', 'smell', 'medical', 'chemical'];
+        const desc = description.toLowerCase();
+        
+        for (let keyword of urgentKeywords) {
+            if (desc.includes(keyword)) {
+                return 'high';
+            }
+        }
+        return 'normal';
+    }
+
+    function showStatus(message, type) {
+        const statusDiv = document.getElementById('statusMessage');
+        statusDiv.textContent = message;
+        statusDiv.className = `status-message status-${type} show`;
+        
+        setTimeout(() => {
+            statusDiv.classList.remove('show');
+        }, 5000);
+    }
+
+    // Auto-hide status messages
+    document.addEventListener('DOMContentLoaded', function() {
+        // Add some initial setup if needed
+        console.log('Waste Report System initialized');
+        
+        // Check if device has camera
+        if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+            showStatus('Camera not available on this device. You can still upload images from gallery. 📷', 'error');
+        }
+    });
+
+    // Handle form submission with Enter key
+    document.addEventListener('keypress', function(e) {
+        if (e.key === 'Enter' && e.target.tagName !== 'TEXTAREA') {
+            e.preventDefault();
+        }
+    });
+
+    // Add smooth scrolling for better UX
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+
+    // Prevent form submission on newsletter
+    document.querySelector('.newsletter form').addEventListener('submit', function(e) {
+        e.preventDefault();
+        const email = this.querySelector('input[type="email"]').value;
+        if (email) {
+            showStatus('Thank you for subscribing! 📧✅', 'success');
+            this.querySelector('input[type="email"]').value = '';
+        }
+    });
+
+    // Add loading animation for better UX
+    function showLoading() {
+        const submitBtn = document.querySelector('.btn-submit');
+        const originalText = submitBtn.textContent;
+        submitBtn.textContent = '⏳ Processing...';
+        submitBtn.disabled = true;
+        
+        setTimeout(() => {
+            submitBtn.textContent = originalText;
+            submitBtn.disabled = false;
+        }, 3000);
+    }
+
+    // Enhanced error handling for camera
+    window.addEventListener('error', function(e) {
+        if (e.message.includes('camera') || e.message.includes('media')) {
+            showStatus('Camera error occurred. Please refresh and try again. 📷❌', 'error');
+        }
+    });
+
+    // Add drag and drop functionality for image upload
+    const uploadSection = document.querySelector('.upload-section');
+    
+    uploadSection.addEventListener('dragover', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.style.backgroundColor = '#f0f8f0';
+        this.style.borderColor = '#008000';
+    });
+
+    uploadSection.addEventListener('dragleave', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.style.backgroundColor = '';
+        this.style.borderColor = '';
+    });
+
+    uploadSection.addEventListener('drop', function(e) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.style.backgroundColor = '';
+        this.style.borderColor = '';
+        
+        const files = e.dataTransfer.files;
+        if (files.length > 0 && files[0].type.startsWith('image/')) {
+            const file = files[0];
+            capturedImageData = file;
+            
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                displayCapturedImage(e.target.result);
+                showStatus('Image dropped successfully! 📁✅', 'success');
+            };
+            reader.readAsDataURL(file);
+        } else {
+            showStatus('Please drop a valid image file 📷❌', 'error');
+        }
+    });
+
+    // Add image preview functionality
+    function previewImage(file) {
+        const reader = new FileReader();
+        reader.onload = function(e) {
+            const preview = document.createElement('div');
+            preview.innerHTML = `
+                <div style="position: relative; display: inline-block; margin: 10px;">
+                    <img src="${e.target.result}" style="width: 100px; height: 100px; object-fit: cover; border-radius: 10px; border: 2px solid #008000;">
+                    <button onclick="this.parentElement.remove()" style="position: absolute; top: -5px; right: -5px; background: #e74c3c; color: white; border: none; border-radius: 50%; width: 20px; height: 20px; font-size: 12px; cursor: pointer;">×</button>
+                </div>
+            `;
+            document.querySelector('.file-upload').appendChild(preview);
+        };
+        reader.readAsDataURL(file);
+    }
+
+    // Add geolocation accuracy check
+    function getCurrentLocationWithAccuracy() {
+        if (navigator.geolocation) {
+            const options = {
+                enableHighAccuracy: true,
+                timeout: 10000,
+                maximumAge: 60000
+            };
+            
+            showStatus('Getting precise location... 📍', 'success');
+            
+            navigator.geolocation.getCurrentPosition(
+                (position) => {
+                    const lat = position.coords.latitude;
+                    const lng = position.coords.longitude;
+                    const accuracy = position.coords.accuracy;
+                    
+                    document.getElementById('locationInput').value = `Lat: ${lat.toFixed(6)}, Lng: ${lng.toFixed(6)} (±${Math.round(accuracy)}m)`;
+                    showStatus(`Location obtained with ${Math.round(accuracy)}m accuracy! 📍✅`, 'success');
+                },
+                (error) => {
+                    let errorMsg = 'Could not get location. ';
+                    switch(error.code) {
+                        case error.PERMISSION_DENIED:
+                            errorMsg += 'Location permission denied.';
+                            break;
+                        case error.POSITION_UNAVAILABLE:
+                            errorMsg += 'Location information unavailable.';
+                            break;
+                        case error.TIMEOUT:
+                            errorMsg += 'Location request timed out.';
+                            break;
+                    }
+                    showStatus(errorMsg + ' Please enter manually. 📍❌', 'error');
+                },
+                options
+            );
+        }
+    }
+
+    // Advanced form validation
+    function validateForm() {
+        const location = document.getElementById('locationInput').value.trim();
+        const description = document.getElementById('descriptionInput').value.trim();
+        const contact = document.getElementById('contactInput').value.trim();
+        
+        const errors = [];
+        
+        if (!capturedImageData) {
+            errors.push('Please capture or select an image');
+        }
+        
+        if (!location || location.length < 10) {
+            errors.push('Please provide a detailed location (minimum 10 characters)');
+        }
+        
+        if (!description || description.length < 20) {
+            errors.push('Please provide a detailed description (minimum 20 characters)');
+        }
+        
+        if (contact && !isValidPhoneNumber(contact)) {
+            errors.push('Please enter a valid phone number');
+        }
+        
+        if (errors.length > 0) {
+            showStatus('❌ ' + errors.join('. '), 'error');
+            return false;
+        }
+        
+        return true;
+    }
+
+    function isValidPhoneNumber(phone) {
+        const phoneRegex = /^[\+]?[1-9][\d]{0,15}$/;
+        return phoneRegex.test(phone.replace(/[\s\-\(\)]/g, ''));
+    }
+
+    // Enhanced submit function with validation
+    function submitReportEnhanced() {
+        if (!validateForm()) {
+            return;
+        }
+        
+        showLoading();
+        submitReport();
+    }
+
+    // Update the submit button to use enhanced function
+    document.addEventListener('DOMContentLoaded', function() {
+        const submitBtn = document.querySelector('.btn-submit');
+        submitBtn.setAttribute('onclick', 'submitReportEnhanced()');
+    });
+  </script>
+
+</body>
+</html>
