@@ -69,7 +69,7 @@ button:hover {
 
 .toggle a,
 .forgot a {
-    color: #90ee90;
+    color: black ;
     cursor: pointer;
     text-decoration: underline;
 }
