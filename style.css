@@ -7,17 +7,20 @@
 
 
 
-        .footer-box{
+        
+        .footer-box {
             width: 200px;
             height: 100px;
-            
+            background-color: rgb(158, 145, 163);
             display: flex;
             justify-content: center;
             align-items: center;
             cursor: pointer;
             border-radius: 8px;
             font-weight: bold;
-      }
+        }
+    
+    
 
 #nav{
  height:100px;
@@ -141,7 +144,7 @@
 }
 
 #nav2_1{
-    height: 40px;
+     height: 40px;
     background-color: #008000; 
     margin:0%;
     display: flex;
@@ -274,7 +277,7 @@ h3.heading{
 
 .footer-box{
             margin-top: 15px;
-            border: 1px solid slategray;
+            border: 1px solid rgb(255, 255, 255);
             height: 94.11px;  
             width: 175.74px;
             display: inline;

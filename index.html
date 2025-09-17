@@ -24,6 +24,7 @@
   overflow: hidden;
   position: relative;
 }
+
 .slides {
   display: flex;
   width: 600%; /* 6 images */
@@ -31,7 +32,7 @@
 }
 .slides img {
   width: 100%;
-  object-fit: cover;
+  object-fit: fill;
 }
 @keyframes slide {
   0%,10%   { margin-left: 0; }
@@ -79,12 +80,12 @@
 
           <div id="big-banner">
             <div class="slides">
-                <img id="slider-rush" src="/images/sihimage0.avif" alt="Image 1">
-                <img id="slider-rush" src="/images/sihimage2.avif" alt="Image 2">
-                <img id="slider-rush" src="/images/sihimage9.jpg" alt="Image 3">
-                <img id="slider-rush" src="/images/sihimage3.avif" alt="Image 4">
-                <img id="slider-rush" src="/images/sihimage8.webp" alt="Image 5">
-                <img id="slider-rush" src="/images/sihimage4.jpg" alt="Image 6">
+                <img id="slider-rush" src="/images/slider-1.jpg" alt="Image 1">
+                <img id="slider-rush" src="/images/slider-2.jpg" alt="Image 2">
+                <img id="slider-rush" src="/images/slider3.jpg" alt="Image 3">
+                <img id="slider-rush" src="/image" alt="Image 4">
+                <img id="slider-rush" src="/images" alt="Image 5">
+                <img id="slider-rush" src="/images/slider6.webp" alt="Image 6">
             </div>
         </div>
            <div id="whats-new-links" >
@@ -149,28 +150,31 @@
          <div id="section-van"><h1>Revolutionary features</h1> </div>
          <div id="section-tagline">Transforming waste management with cutting-edge technology</div>
          <div id="feature-div-1"  >
-
-          <a href="#1" style="margin: none;">
-            <div class="features" id="feature-1" >
-            <div id="div-feature" style="height: 350px;">
-              <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/IoT-bin.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Senser integrated  smart Bins</u></h2></pre></span>
-          <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
-          </div></a> 
-          <a href="#2" style="margin: none;">
-            <div class="features" id="feature-2" >
-            <div id="div-feature" style="height: 350px;">
-              <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/solid-waste-processing-unit.webp"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Click and Clean </u></h2></pre></span>
-          <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
-          </div></a> 
             <a href="garbage.html" style="margin: none;">
-            <div class="features" id="feature-3" >
+            <div class="features" id="feature-1" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
             src="/images/garbage-vehicle.avif"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Track the Garbage Vans near you</u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
           </div></a> 
+
+            <a href="smart_bin.html" style="margin: none;">
+            <div class="features" id="feature-2" >
+            <div id="div-feature" style="height: 350px;">
+              <span id="span-feature"> <img id="span-feature-images" 
+            src="/images/IoT-bin.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u style="padding-left: 15px;">Senser integrated  smart Bins</u></h2></pre></span>
+          <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
+          </div></a>
+           
+          
+            <a href="game.html" style="margin: none;">
+            <div class="features" id="feature-3" >
+            <div id="div-feature" style="height: 350px;">
+              <span id="span-feature"> <img id="span-feature-images" 
+            src="/images/game-waste.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u style="padding-left: 20px;">Citizen Training Program </u></h2></pre></span>
+          <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
+          </div></a>
+         
 
 
          </div>
@@ -179,24 +183,23 @@
             <div class="features" id="feature-4" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/solid-waste-processing-unit.webp"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Waste  Recycling  process</u></h2></pre></span>
+            src="/images/article-shop.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 30px;"> <u style="padding-left: 65px;">Utility Shop</u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
           </div></a> 
             <a href="#5" style="margin: none;">
             <div class="features" id="feature-5" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/solid-waste-processing-unit.webp"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Waste  Recycling  process</u></h2></pre></span>
+            src="/images/solid-waste-processing-unit.webp"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u style="padding-left: 15px;">Waste  Recycling  process</u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
           </div></a> 
-            <a href="game.html" style="margin: none;">
+           <a href="#2" style="margin: none;">
             <div class="features" id="feature-6" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/game-waste.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Citizen Training Program </u></h2></pre></span>
+            src="/images/solid-waste-processing-unit.webp"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u style="padding-left: 65px;">Click and Clean </u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
-          </div></a> 
-
+          </div></a>
 
           </div>
     
@@ -215,9 +218,9 @@
     <div id="footer-0">
 
           <div style="margin-left: 220px; margin-right: 3px;"  class="footer-box" id="ing-box-0" ></div>      
-          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-1"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-3"></div>    
           <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-2"></div>        
-          <div style="margin-right: 4px;"    class="footer-box"  id="ing-box-3"></div>    
+          <div style="margin-right: 4px;"    class="footer-box"  id="ing-box-1"></div>    
           <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-4"></div>   
           <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-5"></div>    
 
