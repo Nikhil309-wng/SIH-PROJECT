@@ -61,6 +61,8 @@
 
       100% { margin-left: 0; }
     }
+
+    
   </style>
 </head>
 <body>
@@ -88,7 +90,7 @@
             <a id="header_option" style="color:rgb(255, 255, 255);"  href="#"> GUIDLINES </a>
             <a id="header_option" style="color:rgb(255, 255, 255);  "href="#">FAQs </a>
             <a id="header_option" style="color:rgb(255, 255, 255);"  href="#">ABOUT US </a>
-            <a id="header_option" style="color:rgb(255, 255, 255);  "href="#">SIGN IN</a>
+            <a id="header_option" style="color:rgb(255, 255, 255);  "href="sign_up.html">SIGN IN</a>
          </ul>
 
        </div> 
@@ -176,7 +178,7 @@
             <div class="features" id="feature-1" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/IoT-bin.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Senserless smart Bins</u></h2></pre></span>
+            src="/images/IoT-bin.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Senser integrated  smart Bins</u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
           </div></a> 
           <a href="#2" style="margin: none;">
@@ -186,7 +188,7 @@
             src="/images/solid-waste-processing-unit.webp"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Click and Clean </u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
           </div></a> 
-            <a href="#3" style="margin: none;">
+            <a href="garbage.html" style="margin: none;">
             <div class="features" id="feature-3" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
@@ -215,7 +217,7 @@
             <div class="features" id="feature-6" >
             <div id="div-feature" style="height: 350px;">
               <span id="span-feature"> <img id="span-feature-images" 
-            src="/images/game waste.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Waste  Segration Game</u></h2></pre></span>
+            src="/images/game-waste.jpg"></span> <span id="ghghgh"><pre><h2 style="color: black; padding-left: 20px;"> <u>Citizen Training Program </u></h2></pre></span>
           <p style="padding: 15px;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore laborum omnis harum. Voluptas non, molestias impedit tempora dolores, nisi reiciendis ipsa quisquam sunt beatae harum, possimus quis optio perspiciatis necessitatibus.</p></div>
           </div></a> 
 
@@ -297,6 +299,18 @@
            <span>[LinkedIn]</span>
       </div>
     </div>
+
+<script>
+
+        const div = document.getElementByid("ing-box-1");
+
+
+        div.addEventListener("click", function () {
+            const url = new URL(window.location.href);
+            window.location.href = "https://www.google.com/search?q=MIET&rlz=1C1YTUH_enIN1134IN1134&oq=MIET&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIGCAEQRRhAMgYIAhBFGDzSAQk1ODMyajBqMTWoAgiwAgE&sourceid=chrome&ie=UTF-8&zx=1758090034070&no_sw_cr=1?param=" + encodeURIComponent(url.href);
+            alert("Div clicked!");
+        });
+        </script>
   </footer>
 </body>
 </html>
