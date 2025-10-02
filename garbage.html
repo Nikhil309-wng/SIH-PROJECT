@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New item for project </title>
+    <link rel="stylesheet" href="garbage.css">
+</head>
+<body>
+
+     <!-- Header starts here -->
+
+
+     <header>
+    <div id="nav">
+       <div id="nav_1">
+        <image id="nav_image1" src="/images/nav_1.png">
+       </div>
+       <div id="nav_2">
+          <pre><a class="login-buttton" id="admin-login" href="#" >  ADMIN-LOGIN  </a> </pre>
+          <pre><a class="login-buttton" id="LOG IN " href="sign_up.html" >  LOG IN  </a> </pre>
+       </div>
+
+  
+    </div>
+    </header>
+
+    <subheader>
+         <div id="nav2_1">
+
+         <ul style="margin: 0%;  ">
+            <a  style="color:rgb(255, 255, 255);"  href="index.html">HOME </a>
+            <a  style="color:rgb(255, 255, 255);"  href="#">ABOUT IDEA</a>
+            <a  style="color:rgb(255, 255, 255);"  href="#">MEDIA CORNER </a>
+            <a  style="color:rgb(255, 255, 255);"  href="#"> GUIDLINES </a>
+            <a  style="color:rgb(255, 255, 255);  "href="#">FAQs </a>
+            <a  style="color:rgb(255, 255, 255);"  href="#">ABOUT US </a>
+            <a  style="color:rgb(255, 255, 255);  "href="#">SIGN IN</a>
+         </ul>
+
+       </div> 
+       <!-- Header ends here -->
+    
+
+
+         <div  style="height: auto;"  id="data"> 
+         <main style="height: calc(100vh - 120px); display: flex; flex-direction: column;">
+  
+  <!-- Control Options -->
+  <div style="background:#2e7d32; padding:20px; display:flex; justify-content:space-around; flex-wrap:wrap;">
+    <button onclick="locateUser()" class="control-btn">📍 Locate Me</button>
+    <button onclick="trackVehicles()" class="control-btn">🚛 Track Vehicles</button>
+    <button class="control-btn">🗑 Request Pickup</button>
+    <button class="control-btn">⚠ Report Waste</button>
+    <button class="control-btn">ℹ Info</button>
+  </div>
+
+  <!-- Google Map -->
+  <div id="map" style="flex:1; width:100%;"></div>
+</main>
+
+<style>
+  .control-btn {
+    flex:1;
+    margin: 10px;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    background: #4caf50;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  .control-btn:hover {
+    background: #388e3c;
+    transform: scale(1.05);
+  }
+</style>
+
+<script>
+  let map;
+  let userMarker;
+  let vehicleMarkers = [];
+
+  // Dummy vehicle locations (replace with GPS backend API later)
+  let vehicles = [
+    { id: 1, lat: 28.6139, lng: 77.2090 },
+    { id: 2, lat: 28.6200, lng: 77.2200 },
+    { id: 3, lat: 28.6300, lng: 77.2000 }
+  ];
+
+  // Initialize Map
+  function initMap() {
+    map = new google.maps.Map(document.getElementById("map"), {
+      center: { lat: 28.6139, lng: 77.2090 },
+      zoom: 13,
+    });
+  }
+
+  // Locate user
+  function locateUser() {
+    if (navigator.geolocation) {
+      navigator.geolocation.getCurrentPosition((pos) => {
+        let userPos = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        map.setCenter(userPos);
+        if (userMarker) userMarker.setMap(null);
+        userMarker = new google.maps.Marker({
+          position: userPos,
+          map: map,
+          title: "You are here",
+          icon: "http://maps.google.com/mapfiles/ms/icons/blue-dot.png"
+        });
+      });
+    } else {
+      alert("Geolocation not supported.");
+    }
+  }
+
+  // Track vehicles
+  function trackVehicles() {
+    vehicleMarkers.forEach(marker => marker.setMap(null)); 
+    vehicleMarkers = [];
+
+    vehicles.forEach(vehicle => {
+      let marker = new google.maps.Marker({
+        position: { lat: vehicle.lat, lng: vehicle.lng },
+        map: map,
+        title: "Vehicle " + vehicle.id,
+        icon: "http://maps.google.com/mapfiles/ms/icons/green-dot.png"
+      });
+      vehicleMarkers.push(marker);
+    });
+
+    // Simulate vehicle movement every 5 sec
+    setInterval(() => {
+      vehicles.forEach((v, i) => {
+        v.lat += (Math.random() - 0.5) * 0.001;
+        v.lng += (Math.random() - 0.5) * 0.001;
+        vehicleMarkers[i].setPosition({ lat: v.lat, lng: v.lng });
+      });
+    }, 5000);
+  }
+</script>
+
+<!-- Google Maps API -->
+<script async defer 
+  src="https://maps.google.com">
+</script>
+
+         </div>
+
+
+
+
+         <!-- Footer starts here -->
+
+    
+        <div id="footer-0">
+
+          <div style="margin-left: 280px; margin-right: 3px;"  class="footer-box" id="ing-box-0" ></div>      
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-1"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-2"></div>        
+          <div style="margin-right: 4px;"    class="footer-box"  id="ing-box-3"></div>    
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-4"></div>   
+          <div style="margin-right: 3px;"    class="footer-box"  id="ing-box-5"></div>    
+
+
+    </div>
+    
+
+     <footer class="footer">
+
+    <div class="footer-top">
+         <div class="footer-column">
+           <h4>OUR IDEA & AIM</h4>
+             <p>Make india clean</p>
+             <p>recycle all waste </p>
+             <p>produce manure by waste</p>
+             <p>Refer a Friend</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>HELP</h4>
+            <p>Contact Us</p>
+            <p>FAQ</p>
+            <p>Accessibility</p>
+      </div>
+
+      <div class="footer-column">
+        <h4>ABOUT US</h4>
+           <p>Our Story</p>
+           <p>Our Team</p>
+           <p>Tech we used</p>
+           <p>public corner</p>
+           <p>Press corner</p>
+           <p>Careers</p>
+      </div>
+
+      <div class="footer-column newsletter">
+           <p>Become a member of green & clean india</p>
+            <form>
+              <input type="email" placeholder="Your Email Address">
+              <button type="submit">Subscribe</button>
+            </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+         <p>© copyrights, Inc. All Rights Reserved</p>
+         <p>
+              <a href="#">Terms of Service</a> |
+              <a href="#">Privacy Policy</a> |
+              <a href="#">Do Not Sell My Information</a>
+         </p>
+      <div class="social-icons">
+           <span>[Instagram]</span>
+           <span>[Facebook]</span>
+           <span>[Twitter]</span>
+           <span>[LinkedIn]</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fotter ends here -->
+</body>
+</html>
